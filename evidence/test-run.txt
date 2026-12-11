@@ -1,0 +1,19 @@
+Python 3.9.6
+test_foreign_link_and_future_date_are_rejected (test_learning.LearningTests) ... ok
+test_published_backlog_claims_no_completion (test_learning.LearningTests) ... ok
+test_verified_requires_personal_artifacts (test_learning.LearningTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+Python 3.12.16
+test_foreign_link_and_future_date_are_rejected (test_learning.LearningTests.test_foreign_link_and_future_date_are_rejected) ... ok
+test_published_backlog_claims_no_completion (test_learning.LearningTests.test_published_backlog_claims_no_completion) ... ok
+test_verified_requires_personal_artifacts (test_learning.LearningTests.test_verified_requires_personal_artifacts) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
