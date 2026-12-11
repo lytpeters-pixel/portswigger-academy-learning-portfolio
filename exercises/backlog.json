@@ -1,0 +1,6 @@
+[
+  {"topic":"Authentication","control_question":"What proves that a session is active and bound to an identity?","status":"planned","lab_url":null,"verified_on":null,"sanitized_evidence":null},
+  {"topic":"Object access control","control_question":"Which decision binds a subject to an object and operation?","status":"planned","lab_url":null,"verified_on":null,"sanitized_evidence":null},
+  {"topic":"Business logic","control_question":"Which state transition or arithmetic invariant should the service enforce?","status":"planned","lab_url":null,"verified_on":null,"sanitized_evidence":null},
+  {"topic":"Response evidence","control_question":"What can a response establish and what requires a second observation?","status":"planned","lab_url":null,"verified_on":null,"sanitized_evidence":null}
+]
